@@ -70,14 +70,16 @@
   <link rel="stylesheet" href="css/style.css">
 
   <!-- Typography override: crisp editorial headings + playful handwritten TOC & links -->
-  <style>
+ <style>
     :root {
       --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
       --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
       --font-sketch:  'Caveat', 'Patrick Hand', cursive !important;
     }
 
+    /* Normal Inter text everywhere, including the sidenav menu bar */
     body,
+    .nav-label,
     .home-intro,
     .page-subtitle,
     .blog-post-body,
@@ -93,7 +95,6 @@
     .about-heading,
     .paper-venue,
     .card-venue,
-    .news-date,
     .service-scope,
     .entry-date,
     .blog-post-date,
@@ -105,9 +106,18 @@
       letter-spacing: normal !important;
     }
 
+    /* Handwriting font for the month/year dates + playful accents */
+    .news-date {
+      font-family: 'Caveat', 'Patrick Hand', cursive !important;
+      font-size: 16px !important;
+      font-weight: 500 !important;
+      letter-spacing: 0.02em !important;
+      text-transform: none !important;
+      padding-top: 0 !important;
+    }
+
     .about-toc-link,
     .side-toc-link,
-    .nav-label,
     .paper-link,
     .card-links a,
     .teaching-quote,
