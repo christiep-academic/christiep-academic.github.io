@@ -145,23 +145,17 @@
       opacity: 0.9 !important;
     }
 
-    /* Keep "Research Papers" on a single line next to the filter chips */
-    .subsection-header {
-      flex-wrap: nowrap !important;
-      align-items: center !important;
-      gap: 16px !important;
+    /* 1. No underline bar under section headers (Research Highlights, Research Papers, Education, etc.) */
+    .section-heading::after,
+    .subsection-title::after,
+    .about-heading::after {
+      display: none !important;
+      content: none !important;
     }
-    .subsection-header .subsection-title {
-      flex: 0 0 auto !important;
-      white-space: nowrap !important;
-    }
-    .subsection-header .research-filters {
-      flex: 1 1 auto !important;
-      justify-content: flex-start !important;
-      margin-bottom: 0 !important;
-    }
-    /* Match the underline exactly to whatever color the text is */
+
+    /* 2. Keep the underline under "Ching Christie Pang" and match it to the exact text color */
     .paper-authors strong u {
+      text-decoration: underline !important;
       text-decoration-color: currentColor !important;
     }
   </style>
