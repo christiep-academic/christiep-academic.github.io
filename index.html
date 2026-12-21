@@ -125,6 +125,26 @@
     .loader-text {
       font-family: 'Caveat', 'Patrick Hand', cursive !important;
     }
+
+   /* Remove the extra teal/brown underline under section headings */
+    .section-heading::after,
+    .subsection-title::after,
+    .about-heading::after {
+      display: none !important;
+      content: none !important;
+    }
+
+    /* Restore your original single subtle divider line on headings */
+    .subsection-title,
+    .about-heading {
+      border-bottom: 1px solid var(--clr-border) !important;
+      padding-bottom: 10px !important;
+    }
+    .subsection-header .subsection-title,
+    .service-header .about-heading {
+      border-bottom: none !important;
+      padding-bottom: 0 !important;
+    }
   </style>
 
   <script>
