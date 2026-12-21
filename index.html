@@ -66,43 +66,54 @@
   <link rel="icon" type="image/x-icon" href="icon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Kalam:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 
   <!-- Typography override: crisp editorial headings + playful handwritten TOC & links -->
   <style>
-    /* Keep main page & section headings clean, readable, and properly cased */
+    :root {
+      --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+      --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+      --font-sketch:  'Caveat', 'Patrick Hand', cursive !important;
+    }
+
+    body,
+    .home-intro,
+    .page-subtitle,
+    .blog-post-body,
+    .paper-title,
+    .paper-authors,
+    .card-info h3,
+    .service-role,
+    .entry-institution,
     .page-title,
     .home-greeting,
     .section-heading,
     .subsection-title,
-    .about-heading {
-      font-family: 'Newsreader', Georgia, serif !important;
+    .about-heading,
+    .paper-venue,
+    .card-venue,
+    .news-date,
+    .service-scope,
+    .entry-date,
+    .blog-post-date,
+    .blog-tag,
+    .filter-chip {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+      font-style: normal !important;
       text-transform: none !important;
-      letter-spacing: -0.01em !important;
-      font-weight: 500 !important;
+      letter-spacing: normal !important;
     }
 
-    /* Apply handwriting style to the sidebar TOC (Education, Awards, Service, etc.) */
     .about-toc-link,
-    .side-toc-link {
-      font-family: 'Kalam', 'Caveat', cursive !important;
-      font-size: 16px !important;
-      font-weight: 400 !important;
-      letter-spacing: 0.01em;
-      padding: 4px 0 !important;
-    }
-
-    /* Optional: subtle handwritten feel on the left nav labels & filter chips */
-    .nav-label {
-      font-family: 'Kalam', 'Caveat', cursive !important;
-      font-size: 16px !important;
-    }
-
+    .side-toc-link,
+    .nav-label,
     .paper-link,
-    .card-links a {
-      font-family: 'Kalam', 'Caveat', cursive !important;
-      font-size: 16px !important;
+    .card-links a,
+    .teaching-quote,
+    .filter-slash-btn,
+    .loader-text {
+      font-family: 'Caveat', 'Patrick Hand', cursive !important;
     }
   </style>
 
