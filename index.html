@@ -126,24 +126,39 @@
       font-family: 'Caveat', 'Patrick Hand', cursive !important;
     }
 
-   /* Remove the extra teal/brown underline under section headings */
+   /* 1. Make heading underline match the text color (white in dark mode) */
     .section-heading::after,
     .subsection-title::after,
     .about-heading::after {
-      display: none !important;
-      content: none !important;
+      display: block !important;
+      content: '' !important;
+      background: var(--clr-text) !important;
+      height: 2px !important;
+      opacity: 0.9 !important;
     }
 
-    /* Restore your original single subtle divider line on headings */
-    .subsection-title,
-    .about-heading {
-      border-bottom: 1px solid var(--clr-border) !important;
-      padding-bottom: 10px !important;
+    /* 2. Bigger handwritten TOC links (Research Papers, Posters, Thesis, etc.) */
+    .about-toc-link,
+    .side-toc-link {
+      font-size: 18px !important;
+      line-height: 1.35 !important;
+      padding: 5px 0 !important;
     }
-    .subsection-header .subsection-title,
-    .service-header .about-heading {
-      border-bottom: none !important;
-      padding-bottom: 0 !important;
+
+    /* 3. Keep "Research Papers" on a single line next to the filter chips */
+    .subsection-header {
+      flex-wrap: nowrap !important;
+      align-items: center !important;
+      gap: 16px !important;
+    }
+    .subsection-header .subsection-title {
+      flex: 0 0 auto !important;
+      white-space: nowrap !important;
+    }
+    .subsection-header .research-filters {
+      flex: 1 1 auto !important;
+      justify-content: flex-start !important;
+      margin-bottom: 0 !important;
     }
   </style>
 
