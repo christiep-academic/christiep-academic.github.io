@@ -69,8 +69,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 
-  <!-- Typography override: crisp editorial headings + playful handwritten TOC & links -->
- <style>
+  <style>
     :root {
       --font-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
       --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
@@ -106,7 +105,7 @@
       letter-spacing: normal !important;
     }
 
-    /* Handwriting font for the month/year dates + playful accents */
+    /* Handwriting font for the month/year dates */
     .news-date {
       font-family: 'Caveat', 'Patrick Hand', cursive !important;
       font-size: 16px !important;
@@ -116,6 +115,7 @@
       padding-top: 0 !important;
     }
 
+    /* Handwriting font for accents & action links */
     .about-toc-link,
     .side-toc-link,
     .paper-link,
@@ -126,7 +126,15 @@
       font-family: 'Caveat', 'Patrick Hand', cursive !important;
     }
 
-   /* 1. Make heading underline match the text color (white in dark mode) */
+    /* Bigger handwritten TOC links (Research Papers, Posters, Thesis, etc.) */
+    .about-toc-link,
+    .side-toc-link {
+      font-size: 18px !important;
+      line-height: 1.35 !important;
+      padding: 5px 0 !important;
+    }
+
+    /* Heading underline matches text color (white in dark mode) instead of teal */
     .section-heading::after,
     .subsection-title::after,
     .about-heading::after {
@@ -137,15 +145,7 @@
       opacity: 0.9 !important;
     }
 
-    /* 2. Bigger handwritten TOC links (Research Papers, Posters, Thesis, etc.) */
-    .about-toc-link,
-    .side-toc-link {
-      font-size: 18px !important;
-      line-height: 1.35 !important;
-      padding: 5px 0 !important;
-    }
-
-    /* 3. Keep "Research Papers" on a single line next to the filter chips */
+    /* Keep "Research Papers" on a single line next to the filter chips */
     .subsection-header {
       flex-wrap: nowrap !important;
       align-items: center !important;
@@ -272,10 +272,9 @@
             </h1>
             <div class="home-intro">
               <p>
-                你好 (nei5 hou2), I am Christie Pang (彭晴), a Ph.D. student at HKUST advised by
+              你好 (nei5 hou2), I am Christie Pang (彭晴), a Ph.D. student at HKUST advised by
                 <a href="https://panhui.people.ust.hk/" target="_blank" rel="noopener">Prof. Pan Hui</a>
-                and <a href="https://www.cse.ust.hk/~jamesk/" target="_blank" rel="noopener">Prof. James Kwok</a>.
-                I have a naturally curious mind that drifts between philosophy, designing, and trying to make sense of the world.
+                and <a href="https://sweb.cityu.edu.hk/hongbofu/" target="_blank" rel="noopener">Prof. Hongbo Fu</a>.  
               </p>
               <p>
                 My research sits at the intersection of CS, the arts, and human experience, centred on human-computer interaction (HCI), especially in
@@ -803,7 +802,7 @@
                 <div class="entry-left">
                   <p class="entry-institution">Hong Kong University of Science and Technology</p>
                   <p class="entry-degree">Ph.D. in Individualized Interdisciplinary Program (HAI)</p>
-                  <p class="entry-note">Supervisors: <a href="https://panhui.people.ust.hk/" target="_blank" rel="noopener">Prof. Pan Hui</a> (IIP) &amp; <a href="https://www.cse.ust.hk/~jamesk/" target="_blank" rel="noopener">Prof. James Kwok</a> (CSE)</p>
+                  <p class="entry-note">Supervisors: <a href="https://panhui.people.ust.hk/" target="_blank" rel="noopener">Prof. Pan Hui</a> (IIP) &amp; <a href="https://sweb.cityu.edu.hk/hongbofu/" target="_blank" rel="noopener">Prof. Hongbo Fu</a> (AMC) (previously co-supervised by <a href="https://www.cse.ust.hk/~jamesk/" target="_blank" rel="noopener">Prof. James Kwok</a>, 2024–2026)</p>
                 </div>
                 <div class="entry-right">
                   <p class="entry-date">2024 – Exp. 2028</p>
